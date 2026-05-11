@@ -1,0 +1,11 @@
+# Default funding configuration for all repositories owned by @mayurrawte
+# that do not specify their own .github/FUNDING.yml.
+
+github: mayurrawte
+
+# Uncomment additional funding channels as you set them up:
+# polar: mayurrawte
+# ko_fi: mayurrawte
+# patreon: mayurrawte
+# liberapay: mayurrawte
+# custom: ['https://example.com/sponsor']
